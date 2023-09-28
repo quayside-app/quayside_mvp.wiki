@@ -1,3 +1,5 @@
+**9/27/2023**
+
 Next.js (really react) discourages [DOM-manipulation](https://www.scaler.com/topics/javascript-dom-manipulation/#). DOM-manipulation means giving html elements IDs and manipulating the layout using these IDs. Instead Next.js uses a functioned approach. This means you put your html components in functions as passed parameters into the function that affects that component.
 
 > Here is example of tradition DOM-manipulation in javascript (generated with the help of chatGPT):
